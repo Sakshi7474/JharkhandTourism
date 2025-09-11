@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guided Tours - Jharkhand Tourism</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #2E8B57;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .back-home {
+      background-color: #3CB371;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      display: inline-block;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .back-home:hover {
+      background-color: #2E8B57;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 50px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2E8B57;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      background-color: white;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #3CB371;
+    }
+
+    .card p {
+      color: #555;
+      margin: 5px 0;
+    }
+
+    .price, .phone {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Guided Tours in Jharkhand</h1>
+    <p>Explore Jharkhand with experienced guides</p>
+    <a href="index.html" class="back-home">⬅️ Back to Home</a>
+  </header>
+
+  <section id="guidedtours">
+    <h2>Top Guided Tours</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img src="Ranchi.jpg" alt="Ranchi City Tour">
+        <h3>Ranchi City Tour</h3>
+        <p>Guide: Rajesh Kumar | Route: Ranchi city sightseeing</p>
+        <p class="phone">📞 0651-1234567</p>
+        <p class="price">💰 ₹1000 - ₹2500 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="sunset.jpg" alt="Netarhat Sunset Tour">
+        <h3>Netarhat Sunset Tour</h3>
+        <p>Guide: Sunita Singh | Route: Netarhat hills & sunset points</p>
+        <p class="phone">📞 0651-2345678</p>
+        <p class="price">💰 ₹1500 - ₹3000 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="img6.jpg" alt="Betla National Park Safari">
+        <h3>Betla National Park Safari</h3>
+        <p>Guide: Anil Verma | Route: Wildlife Safari</p>
+        <p class="phone">📞 0651-3456789</p>
+        <p class="price">💰 ₹2000 - ₹4500 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="Dassam Falls.jpg" alt="Dassam & Hundru Falls Tour">
+        <h3>Dassam & Hundru Falls Tour</h3>
+        <p>Guide: Priya Sharma | Route: Waterfalls sightseeing</p>
+        <p class="phone">📞 0651-4567890</p>
+        <p class="price">💰 ₹1800 - ₹4000 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="deoghar.jpg" alt="Deoghar Temple Tour">
+        <h3>Deoghar Temple Tour</h3>
+        <p>Guide: Manoj Yadav | Route: Baidyanath Temple visit</p>
+        <p class="phone">📞 0651-5678901</p>
+        <p class="price">💰 ₹1600 - ₹3800 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="village.jpg" alt="Jharkhand Tribal Village Tour">
+        <h3>Tribal Village Tour</h3>
+        <p>Guide: Rekha Devi | Route: Tribal village experience</p>
+        <p class="phone">📞 0651-6789012</p>
+        <p class="price">💰 ₹2200 - ₹5000 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="treak.jpg" alt="Ranchi Adventure Trek">
+        <h3>Ranchi Adventure Trek</h3>
+        <p>Guide: Vikram Singh | Route: Trekking hills near Ranchi</p>
+        <p class="phone">📞 0651-7890123</p>
+        <p class="price">💰 ₹2500 - ₹5500 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="Jonha Falls.jpg" alt="Jonha Falls Picnic Tour">
+        <h3>Jonha Falls Picnic Tour</h3>
+        <p>Guide: Neha Kumari | Route: Jonha Falls and surroundings</p>
+        <p class="phone">📞 0651-8901234</p>
+        <p class="price">💰 ₹1200 - ₹3000 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="Lodh Falls (Budha Ghagh Falls).jpg" alt="Lodh Falls Adventure">
+        <h3>Lodh Falls Adventure</h3>
+        <p>Guide: Suresh Patel | Route: Waterfalls & trekking</p>
+        <p class="phone">📞 0651-9012345</p>
+        <p class="price">💰 ₹2000 - ₹4500 / tour</p>
+      </div>
+
+      <div class="card">
+        <img src="Hazarbad.jpg" alt="Hazaribagh Wildlife Tour">
+        <h3>Hazaribagh Wildlife Tour</h3>
+        <p>Guide: Alok Kumar | Route: Hazaribagh wildlife sanctuary</p>
+        <p class="phone">📞 0651-0123456</p>
+        <p class="price">💰 ₹2500 - ₹6000 / tour</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

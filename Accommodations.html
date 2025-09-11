@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accommodations - Jharkhand Tourism</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #2E8B57;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    /* Back to Home Button */
+    .back-home {
+      background-color: #3CB371;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      display: inline-block;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .back-home:hover {
+      background-color: #2E8B57;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 50px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2E8B57;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      background-color: white;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #3CB371;
+    }
+
+    .card p {
+      color: #555;
+      margin: 5px 0;
+    }
+
+    .rate, .phone {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Accommodations in Jharkhand</h1>
+    <p>Stay in the best hotels during your travel</p>
+    <a href="index.html" class="back-home">⬅️ Back to Home</a>
+  </header>
+
+  <section id="accommodations">
+    <h2>Top Hotels & Stays</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img src="h1.jpg" alt="Hotel Birsa Vihar">
+        <h3>Hotel Birsa Vihar</h3>
+        <p>Ranchi | AC, Wi-Fi, Restaurant</p>
+        <p class="phone">📞 0651-1234567</p>
+        <p class="rate">💰 ₹1500 - ₹3500 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="h2.jpg" alt="Hotel Prabhat Vihar">
+        <h3>Hotel Prabhat Vihar</h3>
+        <p>Netarhat | AC, Parking, Restaurant</p>
+        <p class="phone">📞 0651-2345678</p>
+        <p class="rate">💰 ₹1200 - ₹3000 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="h3.jpg" alt="Hotel Van Vihar">
+        <h3>Hotel Van Vihar</h3>
+        <p>Betla | AC, Swimming Pool</p>
+        <p class="phone">📞 0651-3456789</p>
+        <p class="rate">💰 ₹2000 - ₹4500 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="h4" alt="Hotel Natraj Vihar">
+        <h3>Hotel Natraj Vihar</h3>
+        <p>Deoghar | AC, Wi-Fi, Restaurant</p>
+        <p class="phone">📞 0651-4567890</p>
+        <p class="rate">💰 ₹1800 - ₹4000 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="h5.avif" alt="Hotel Baidyanath Vihar">
+        <h3>Hotel Baidyanath Vihar</h3>
+        <p>Deoghar | AC, Parking, Restaurant</p>
+        <p class="phone">📞 0651-5678901</p>
+        <p class="rate">💰 ₹1600 - ₹3800 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="hotel1.jpg" alt="Hotel Radisson Blu Ranchi">
+        <h3>Hotel Radisson Blu Ranchi</h3>
+        <p>Ranchi | 5-Star, Pool, Spa</p>
+        <p class="phone">📞 0651-6789012</p>
+        <p class="rate">💰 ₹4500 - ₹9000 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="hotel2.jpg" alt="Hotel Capitol Hill">
+        <h3>Hotel Capitol Hill</h3>
+        <p>Ranchi | Gym, Restaurant, Wi-Fi</p>
+        <p class="phone">📞 0651-7890123</p>
+        <p class="rate">💰 ₹2200 - ₹5000 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="h5.avif" alt="Hotel Chanakya BNR">
+        <h3>Hotel Chanakya BNR</h3>
+        <p>Ranchi | Heritage, Restaurant</p>
+        <p class="phone">📞 0651-8901234</p>
+        <p class="rate">💰 ₹2500 - ₹5500 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="hotel2.jpg" alt="Hotel The Royal Retreat">
+        <h3>Hotel The Royal Retreat</h3>
+        <p>Ranchi | Luxury, Spa, Pool</p>
+        <p class="phone">📞 0651-9012345</p>
+        <p class="rate">💰 ₹4000 - ₹8500 / night</p>
+      </div>
+
+      <div class="card">
+        <img src="hotel1.jpg" alt="Hotel Le Lac Sarovar Portico">
+        <h3>Hotel Le Lac Sarovar Portico</h3>
+        <p>Ranchi | Lake View, Restaurant</p>
+        <p class="phone">📞 0651-0123456</p>
+        <p class="rate">💰 ₹3500 - ₹7000 / night</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

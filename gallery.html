@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📸 Jharkhand Tourist Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #f0f4c3, #dcedc8);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(to right, #8bc34a, #cddc39);
+      color: white;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    .back {
+      display: inline-block;
+      margin: 15px;
+      padding: 10px 15px;
+      background: #cddc39;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .back:hover {
+      background: #8bc34a;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      width: 100%;
+      text-align: center;
+      padding: 10px 0;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    .gallery-item:hover .caption {
+      background: rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📸 Jharkhand Tourist Gallery</h1>
+  </header>
+
+  <a href="index.html" class="back">⬅ Back to Home</a>
+
+  <div class="gallery">
+    <!-- Adventure & Eco-Tourism -->
+    <div class="gallery-item">
+      <img src="Dalama.jpg" alt="Dalma Wildlife Sanctuary">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Topochanilake.jpg" alt="Topchanchi Lake">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Pahari Mandir.jpg" alt="Rajarappa Hills & River">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Parasnath Hill (Shikharji).jpg" alt="Patratu Valley">
+     
+    </div>
+
+    <!-- Cities & Cultural Spots -->
+    <div class="gallery-item">
+      <img src="Ranchi.jpg" alt="Ranchi">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Jamshedhpur.jpg" alt="Jamshedpur">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Dhanbad.jpg" alt="Dhanbad">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Hazarbad.jpg" alt="Hazaribagh">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="giridih.jpg" alt="Giridih">
+    
+    </div>
+
+    <!-- Historical & Religious Sites -->
+    <div class="gallery-item">
+      <img src="Baidyanath.jpg" alt="Baidyanath Jyotirlinga">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Rajarappa.jpg" alt="Rajrappa Temple">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Dalama.jpg" alt="Jagannath Temple">
+     
+    </div>
+
+    <!-- Natural Attractions -->
+    <div class="gallery-item">
+      <img src="img1.jpg" alt="Betla National Park">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Dassam Falls.jpg" alt="Hundru Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Jagannath Temple" alt="Dassam Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Jonha Falls.jpg" alt="Jonha Falls">
+   
+    </div>
+    <div class="gallery-item">
+      <img src="Jamshedhpur.jpg" alt="Lodh Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img2.jpg" alt="Jonha Falls">
+   
+    </div>
+    <div class="gallery-item">
+      <img src="img3.png" alt="Jonha Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img4.png" alt="Jonha Falls">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="img5.jpg" alt="Jonha Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img6.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img7.jpg" alt="Jonha Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="img8.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img9.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img1.jpg" alt="Jonha Falls">
+  
+    </div>
+    <div class="gallery-item">
+      <img src="Dalama.jpg" alt="Dalma Wildlife Sanctuary">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Topochanilake.jpg" alt="Topchanchi Lake">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Pahari Mandir.jpg" alt="Rajarappa Hills & River">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Parasnath Hill (Shikharji).jpg" alt="Patratu Valley">
+     
+    </div>
+
+    <!-- Cities & Cultural Spots -->
+    <div class="gallery-item">
+      <img src="Ranchi.jpg" alt="Ranchi">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Jamshedhpur.jpg" alt="Jamshedpur">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Dhanbad.jpg" alt="Dhanbad">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Hazarbad.jpg" alt="Hazaribagh">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="giridih.jpg" alt="Giridih">
+    
+    </div>
+
+    <!-- Historical & Religious Sites -->
+    <div class="gallery-item">
+      <img src="Baidyanath.jpg" alt="Baidyanath Jyotirlinga">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="Rajarappa.jpg" alt="Rajrappa Temple">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="Dalama.jpg" alt="Jagannath Temple">
+     
+    </div>
+
+    <!-- Natural Attractions -->
+    <div class="gallery-item">
+      <img src="img1.jpg" alt="Betla National Park">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Dassam Falls.jpg" alt="Hundru Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Jagannath Temple" alt="Dassam Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="Jonha Falls.jpg" alt="Jonha Falls">
+   
+    </div>
+    <div class="gallery-item">
+      <img src="Jamshedhpur.jpg" alt="Lodh Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img2.jpg" alt="Jonha Falls">
+   
+    </div>
+    <div class="gallery-item">
+      <img src="img3.png" alt="Jonha Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img4.png" alt="Jonha Falls">
+    
+    </div>
+    <div class="gallery-item">
+      <img src="img5.jpg" alt="Jonha Falls">
+
+    </div>
+    <div class="gallery-item">
+      <img src="img6.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img7.jpg" alt="Jonha Falls">
+     
+    </div>
+    <div class="gallery-item">
+      <img src="img8.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img9.jpg" alt="Jonha Falls">
+      
+    </div>
+    <div class="gallery-item">
+      <img src="img1.jpg" alt="Jonha Falls">
+  
+    </div>
+  </div>
+</body>
+</html>
